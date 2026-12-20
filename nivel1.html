@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nivel 1: Reconociendo Letras | LeoAprende</title>
+    <link rel="icon" type="image/png" href="Logo Leo Aprende.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css?v=2.1.0">
+    <link rel="stylesheet" href="css/juegos.css?v=2.0.0">
+</head>
+<body>
+
+    <header class="encabezado">
+        <a href="index.html" class="logo-grupo">
+            <img src="Logo Leo Aprende.png" alt="Logo de Leo Aprende" class="logo-img">
+            <div class="logo">Leo<span>Aprende</span></div>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navegacion">
+            ☰
+        </button>
+
+        <div class="navegacion" id="navegacion">
+            <nav class="menu">
+                <a href="index.html#inicio">Inicio</a>
+                <a href="index.html#actividades">Nuestras Actividades</a>
+                <a href="index.html#somos">¿Quién es Leo?</a>
+                <a href="login.html" id="enlace-sesion">Iniciar Sesión</a>
+            </nav>
+
+            <div class="header-acciones">
+                <span id="saludo-usuario" class="saludo-usuario oculto"></span>
+                <a href="registro.html" id="boton-registro" class="boton boton-menu">
+                    Regístrate Gratis
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="juego-main tema-n1">
+        <div class="juego-barra-superior">
+            <a href="index.html#actividades" class="enlace-volver">← Volver a Niveles</a>
+            <div class="resumen-progreso">
+                <span class="chip-estado" id="estado-exploradas">🔤 0 / 27 descubiertas</span>
+                <span class="chip-estado" id="estado-puntos">⭐ 0 estrellas</span>
+            </div>
+        </div>
+
+        <section class="juego-cabecera">
+            <span class="etiqueta">NIVEL 1 • RECONOCIENDO LETRAS</span>
+            <h1>Aventura del Abecedario con Leo</h1>
+            <p>
+                Toca cada letra para verla en grande, conocer una palabra amiga y escuchar cómo suena. Luego entra al juego para atrapar la letra correcta.
+            </p>
+            <div class="barra-progreso-fondo" aria-label="Progreso del abecedario">
+                <div class="barra-progreso-relleno" id="barra-n1"></div>
+            </div>
+        </section>
+
+        <div class="pestanas-modo" role="tablist">
+            <button type="button" class="btn-pestana activo" id="tab-explorar" role="tab" aria-selected="true">
+                🔤 Explorar Abecedario
+            </button>
+            <button type="button" class="btn-pestana" id="tab-jugar" role="tab" aria-selected="false">
+                🎮 Juego: Atrapa la Letra
+            </button>
+        </div>
+
+        <!-- MODO 1: EXPLORAR -->
+        <section class="panel-juego" id="panel-explorar">
+            <div class="visor-letra">
+                <div class="visor-simbolo">
+                    <div class="letra-grande" id="visor-mayus">A</div>
+                    <div class="letra-pareja" id="visor-pareja">Mayúscula A • minúscula a</div>
+                </div>
+                <div class="visor-detalle">
+                    <div class="visor-emoji" id="visor-emoji">🐝</div>
+                    <div class="visor-palabra" id="visor-palabra"><mark>A</mark>beja</div>
+                    <div class="visor-nota" id="visor-nota">¡La A de Abeja!</div>
+                    <div class="visor-controles">
+                        <button type="button" class="btn-acento" id="btn-hablar-letra">🔊 Escuchar</button>
+                        <button type="button" class="btn-secundario" id="btn-anterior">← Anterior</button>
+                        <button type="button" class="btn-secundario" id="btn-siguiente">Siguiente →</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="rejilla-abecedario" id="rejilla-abecedario" aria-label="Letras del abecedario"></div>
+        </section>
+
+        <!-- MODO 2: JUEGO -->
+        <section class="panel-juego oculto" id="panel-jugar">
+            <div class="quiz-caja">
+                <span class="chip-estado" id="quiz-racha">🔥 Racha: 0</span>
+                <div class="quiz-emoji" id="quiz-emoji">🐱</div>
+                <div class="quiz-pista-palabra" id="quiz-palabra">_ ato</div>
+                <div class="acciones-juego">
+                    <button type="button" class="btn-acento" id="btn-escuchar-quiz">🔊 Escuchar pista</button>
+                </div>
+
+                <div class="quiz-opciones" id="quiz-opciones"></div>
+
+                <div class="mensaje-feedback" id="quiz-feedback" role="status" aria-live="polite"></div>
+
+                <div class="acciones-juego acciones-nav">
+                    <button type="button" class="boton oculto" id="btn-siguiente-quiz">Siguiente pregunta →</button>
+                    <a href="nivel2.html" class="btn-secundario">Ir al Nivel 2 →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="pie">
+            <p><i>&copy; 2026 - LeoAprende 🦁 Centro Educativo</i> <span id="app-version" class="version-app"></span></p>
+            <a href="index.html">Página Principal 🏠</a>
+        </div>
+    </footer>
+
+    <script src="js/app.js?v=2.0.0" defer></script>
+    <script src="js/registro.js?v=2.0.0" defer></script>
+    <script src="js/nivel1.js?v=2.0.0" defer></script>
+</body>
+</html>

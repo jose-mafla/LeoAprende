@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nivel 2: Mis Primeras Palabras | LeoAprende</title>
+    <link rel="icon" type="image/png" href="Logo Leo Aprende.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css?v=2.1.0">
+    <link rel="stylesheet" href="css/juegos.css?v=2.0.0">
+</head>
+<body>
+
+    <header class="encabezado">
+        <a href="index.html" class="logo-grupo">
+            <img src="Logo Leo Aprende.png" alt="Logo de Leo Aprende" class="logo-img">
+            <div class="logo">Leo<span>Aprende</span></div>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navegacion">
+            ☰
+        </button>
+
+        <div class="navegacion" id="navegacion">
+            <nav class="menu">
+                <a href="index.html#inicio">Inicio</a>
+                <a href="index.html#actividades">Nuestras Actividades</a>
+                <a href="index.html#somos">¿Quién es Leo?</a>
+                <a href="login.html" id="enlace-sesion">Iniciar Sesión</a>
+            </nav>
+
+            <div class="header-acciones">
+                <span id="saludo-usuario" class="saludo-usuario oculto"></span>
+                <a href="registro.html" id="boton-registro" class="boton boton-menu">
+                    Regístrate Gratis
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="juego-main tema-n2">
+        <div class="juego-barra-superior">
+            <a href="index.html#actividades" class="enlace-volver">← Volver a Niveles</a>
+            <div class="resumen-progreso">
+                <span class="chip-estado" id="estado-palabras">✍️ 0 / 18 palabras</span>
+                <span class="chip-estado" id="estado-estrellas-n2">⭐ 0 estrellas</span>
+            </div>
+        </div>
+
+        <section class="juego-cabecera">
+            <span class="etiqueta">NIVEL 2 • MIS PRIMERAS PALABRAS</span>
+            <h1>¡Escribamos Palabras con Leo!</h1>
+            <p>
+                Mira el dibujo, escucha la palabra y escríbela tocando las fichas de abajo o usando el teclado.
+            </p>
+            <div class="barra-progreso-fondo" aria-label="Progreso de palabras">
+                <div class="barra-progreso-relleno" id="barra-n2"></div>
+            </div>
+        </section>
+
+        <div class="filtros-grupo" aria-label="Filtrar por tamaño de palabra">
+            <button type="button" class="btn-pestana activo" data-filtro="todas">Todas (18)</button>
+            <button type="button" class="btn-pestana" data-filtro="3">3 letras</button>
+            <button type="button" class="btn-pestana" data-filtro="4">4 letras</button>
+            <button type="button" class="btn-pestana" data-filtro="5">5 letras</button>
+        </div>
+
+        <section class="panel-juego">
+            <div class="palabra-caja">
+                <div class="palabra-meta">
+                    <span class="chip-estado" id="palabra-contador">Palabra 1 de 18</span>
+                    <span class="chip-estado" id="palabra-largo">3 letras</span>
+                    <span class="chip-estado chip-exito oculto" id="palabra-badge-hecha">✅ ¡Ya escrita!</span>
+                </div>
+
+                <div class="palabra-emoji" id="palabra-emoji">☀️</div>
+                <p class="palabra-pista" id="palabra-pista">Brilla en el cielo de día y nos da luz y calor.</p>
+
+                <button type="button" class="btn-acento" id="btn-escuchar-palabra">🔊 Escuchar palabra</button>
+
+                <div class="ranuras-palabra" id="ranuras-palabra" aria-label="Letras escritas"></div>
+
+                <div class="input-teclado-wrap">
+                    <label for="entrada-palabra">También puedes escribirla con tu teclado:</label>
+                    <input type="text" id="entrada-palabra" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="ESCRIBE AQUÍ">
+                </div>
+
+                <div class="teclado-fichas" id="teclado-fichas" aria-label="Fichas de letras"></div>
+
+                <div class="acciones-juego">
+                    <button type="button" class="btn-secundario" id="btn-pista">💡 Pista</button>
+                    <button type="button" class="btn-secundario" id="btn-borrar">⌫ Borrar</button>
+                    <button type="button" class="btn-secundario" id="btn-limpiar">🔄 Limpiar</button>
+                    <button type="button" class="boton" id="btn-comprobar">Comprobar ✓</button>
+                </div>
+
+                <div class="mensaje-feedback" id="palabra-feedback" role="status" aria-live="polite"></div>
+
+                <div class="acciones-juego acciones-nav">
+                    <button type="button" class="btn-secundario" id="btn-palabra-ant">← Anterior</button>
+                    <button type="button" class="btn-acento" id="btn-palabra-sig">Siguiente palabra →</button>
+                    <a href="nivel3.html" class="btn-secundario">Ir al Nivel 3 →</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="pie">
+            <p><i>&copy; 2026 - LeoAprende 🦁 Centro Educativo</i> <span id="app-version" class="version-app"></span></p>
+            <a href="index.html">Página Principal 🏠</a>
+        </div>
+    </footer>
+
+    <script src="js/app.js?v=2.0.0" defer></script>
+    <script src="js/registro.js?v=2.0.0" defer></script>
+    <script src="js/nivel2.js?v=2.0.0" defer></script>
+</body>
+</html>

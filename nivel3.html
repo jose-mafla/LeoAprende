@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nivel 3: Leyendo con Amor | LeoAprende</title>
+    <link rel="icon" type="image/png" href="Logo Leo Aprende.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css?v=2.1.0">
+    <link rel="stylesheet" href="css/juegos.css?v=2.0.0">
+</head>
+<body>
+
+    <header class="encabezado">
+        <a href="index.html" class="logo-grupo">
+            <img src="Logo Leo Aprende.png" alt="Logo de Leo Aprende" class="logo-img">
+            <div class="logo">Leo<span>Aprende</span></div>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navegacion">
+            ☰
+        </button>
+
+        <div class="navegacion" id="navegacion">
+            <nav class="menu">
+                <a href="index.html#inicio">Inicio</a>
+                <a href="index.html#actividades">Nuestras Actividades</a>
+                <a href="index.html#somos">¿Quién es Leo?</a>
+                <a href="login.html" id="enlace-sesion">Iniciar Sesión</a>
+            </nav>
+
+            <div class="header-acciones">
+                <span id="saludo-usuario" class="saludo-usuario oculto"></span>
+                <a href="registro.html" id="boton-registro" class="boton boton-menu">
+                    Regístrate Gratis
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="juego-main tema-n3">
+        <div class="juego-barra-superior">
+            <a href="index.html#actividades" class="enlace-volver">← Volver a Niveles</a>
+            <div class="resumen-progreso">
+                <span class="chip-estado" id="estado-cuentos">📚 0 / 5 cuentos leídos</span>
+            </div>
+        </div>
+
+        <section class="juego-cabecera">
+            <span class="etiqueta">NIVEL 3 • LEYENDO CON AMOR</span>
+            <h1>Rincón de Cuentos Cortos</h1>
+            <p>
+                Elige una historia, léela a tu ritmo o escúchala en voz alta, y responde las preguntas al final para ganar tu insignia de lector.
+            </p>
+            <div class="barra-progreso-fondo" aria-label="Progreso de lecturas">
+                <div class="barra-progreso-relleno" id="barra-n3"></div>
+            </div>
+        </section>
+
+        <!-- BIBLIOTECA DE CUENTOS -->
+        <section id="vista-biblioteca">
+            <div class="filtros-grupo" aria-label="Filtrar cuentos">
+                <button type="button" class="btn-pestana activo" data-nivel-cuento="todos">Todos (5)</button>
+                <button type="button" class="btn-pestana" data-nivel-cuento="Fácil">Fácil</button>
+                <button type="button" class="btn-pestana" data-nivel-cuento="Medio">Medio</button>
+            </div>
+
+            <div class="rejilla-cuentos" id="rejilla-cuentos"></div>
+        </section>
+
+        <!-- LECTOR DEL CUENTO -->
+        <section class="panel-juego lector-panel oculto" id="vista-lector">
+            <div class="lector-barra">
+                <button type="button" class="btn-secundario" id="btn-volver-biblioteca">← Ver todos los cuentos</button>
+                <div class="lector-controles">
+                    <button type="button" class="btn-acento" id="btn-leer-cuento">🔊 Escuchar cuento</button>
+                    <button type="button" class="btn-secundario oculto" id="btn-detener-lectura">⏹ Detener</button>
+                    <button type="button" class="btn-secundario" id="btn-letra-menos" aria-label="Reducir letra">A−</button>
+                    <button type="button" class="btn-secundario" id="btn-letra-mas" aria-label="Aumentar letra">A+</button>
+                    <button type="button" class="btn-secundario" id="btn-modo-papel">🌙 Papel cálido</button>
+                </div>
+            </div>
+
+            <div class="lector-titulo-box">
+                <div class="lector-emoji" id="lector-emoji">🦁</div>
+                <h2 id="lector-titulo">Título</h2>
+                <span class="chip-estado" id="lector-meta">Fácil • 1 min</span>
+            </div>
+
+            <article class="lector-texto tam-20" id="lector-texto"></article>
+
+            <div class="palabras-magicas" id="palabras-magicas">
+                <h3>✨ Palabras mágicas del cuento</h3>
+                <ul id="lista-magicas"></ul>
+            </div>
+
+            <div class="comprension-box">
+                <h3>🌟 ¿Qué aprendimos en este cuento?</h3>
+                <div id="contenedor-preguntas"></div>
+                <div class="mensaje-feedback" id="cuento-feedback" role="status" aria-live="polite"></div>
+                <div class="acciones-juego acciones-nav">
+                    <button type="button" class="btn-secundario" id="btn-marcar-leido">✅ Marcar como leído</button>
+                </div>
+            </div>
+
+            <div class="lector-pie-nav">
+                <button type="button" class="btn-secundario" id="btn-cuento-ant">← Cuento anterior</button>
+                <button type="button" class="btn-acento" id="btn-cuento-sig">Siguiente cuento →</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="pie">
+            <p><i>&copy; 2026 - LeoAprende 🦁 Centro Educativo</i> <span id="app-version" class="version-app"></span></p>
+            <a href="index.html">Página Principal 🏠</a>
+        </div>
+    </footer>
+
+    <script src="js/app.js?v=2.0.0" defer></script>
+    <script src="js/registro.js?v=2.0.0" defer></script>
+    <script src="js/nivel3.js?v=2.0.0" defer></script>
+</body>
+</html>

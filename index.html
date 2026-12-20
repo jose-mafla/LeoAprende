@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprende con Leo</title>
+    <link rel="icon" type="image/png" href="Logo Leo Aprende.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css?v=2.1.0">
+</head>
+<body>
+
+    <header class="encabezado">
+        <a href="index.html" class="logo-grupo">
+            <img src="Logo Leo Aprende.png" alt="Logo de Leo Aprende" class="logo-img">
+            <div class="logo">Leo<span>Aprende</span></div>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navegacion">
+            ☰
+        </button>
+
+        <div class="navegacion" id="navegacion">
+            <nav class="menu">
+                <a href="#inicio">Inicio</a>
+                <a href="#actividades">Nuestras Actividades</a>
+                <a href="#somos">¿Quién es Leo?</a>
+                <a href="login.html" id="enlace-sesion">Iniciar Sesión</a>
+            </nav>
+
+            <div class="header-acciones">
+                <span id="saludo-usuario" class="saludo-usuario oculto"></span>
+                <a href="registro.html" id="boton-registro" class="boton boton-menu">
+                    Regístrate Gratis
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="portada">
+            <div class="portada-contenido">
+                <span class="etiqueta">CENTRO DE APRENDIZAJE DE LECTOESCRITURA</span>
+
+                <h1>APRENDER ES DIVERTIDO CON LEO</h1>
+
+                <p>
+                    Encuentra actividades completamente gratis y divertidas para aprender lectura y escritura. Reforzando y afianzando los conocimientos de lectoescritura.
+                </p>
+
+                <a href="#actividades" class="boton">
+                    Explorar nuestras actividades →
+                </a>
+            </div>
+
+            <!-- Portada -->
+            <div class="portada-visual">
+                <div class="circulo"></div>
+                <img class="computador" src="img/leo-mascot.png" alt="Leo el león leyendo un libro">
+            </div>
+        </section>
+
+        <section class="beneficios">
+            <article>
+                <span class="beneficio-icono">🔠</span>
+                <div>
+                    <h3>Reconociendo Letras</h3>
+                    <p>El primer paso hacia el mundo de las palabras: exploramos formas, sonidos y trazos para que cada niño reconozca el abecedario con confianza y alegría.</p>
+                </div>
+            </article>
+
+            <article>
+                <span class="beneficio-icono">✍️</span>
+                <div>
+                    <h3>Escribiendo mis Primeras Palabras</h3>
+                    <p>Donde las letras cobran vida: acompañamos el paso del trazo al significado para que cada niño escriba sus primeras palabras con orgullo y fluidez.</p>
+                </div>
+            </article>
+
+            <article>
+                <span class="beneficio-icono">📚</span>
+                <div>
+                    <h3>Leyendo con Amor</h3>
+                    <p>Más que decodificar palabras, enseñamos a disfrutar cada historia: un espacio acogedor donde nace el amor por los libros.</p>
+                </div>
+            </article>
+        </section>
+
+        <section id="actividades" class="actividades">
+            <div class="seccion-titulo">
+                <span class="etiqueta">NUESTROS 3 NIVELES ESPERAN POR TI</span>
+                <h2>Conquista Nuestros Niveles</h2>
+                <p>Haciendo del aprendizaje de tus hijos una experiencia feliz e interactiva.</p>
+            </div>
+        </section>
+
+        <!-- Sección Niveles -->
+        <section class="niveles-seccion">
+            <div class="cards-container">
+                <!-- Tarjeta 1 -->
+                <a href="nivel1.html" class="level-card card-lavender">
+                    <div class="card-media">
+                        <img src="img/nivel1-letras.jpeg" alt="Reconociendo Letras">
+                    </div>
+                    <div class="card-info">
+                        <span class="badge-nivel">NIVEL 1</span>
+                        <h3>Reconociendo Letras</h3>
+                    </div>
+                </a>
+
+                <!-- Tarjeta 2 -->
+                <a href="nivel2.html" class="level-card card-periwinkle">
+                    <div class="card-media">
+                        <img src="img/nivel2-palabras.jpeg" alt="Mis Primeras Palabras">
+                    </div>
+                    <div class="card-info">
+                        <span class="badge-nivel">NIVEL 2</span>
+                        <h3>Mis Primeras Palabras</h3>
+                    </div>
+                </a>
+
+                <!-- Tarjeta 3 -->
+                <a href="nivel3.html" class="level-card card-sky">
+                    <div class="card-media">
+                        <img src="img/nivel3-cuentos.jpeg" alt="Leyendo con amor">
+                    </div>
+                    <div class="card-info">
+                        <span class="badge-nivel">NIVEL 3</span>
+                        <h3>Leyendo con Amor</h3>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- Banner Asesoría -->
+        <section id="nosotros" class="promocion">
+            <div class="promocion-contenido">
+                <span class="etiqueta">¿Necesitas asesoría?</span>
+                <h2>Queremos ser parte de tu proceso educativo</h2>
+                <p>
+                    Escríbenos para una asesoría personalizada, acompañándote en este proceso lindo
+                    de aprendizaje en lectoescritura.
+                </p>
+                <a href="mailto:josemafla93@hotmail.com" class="boton boton-claro">
+                    CONTÁCTANOS
+                </a>
+            </div>
+        </section>
+
+        <!-- QUIÉNES SOMOS -->
+        <section id="somos" class="somos">
+            <div class="somos-titulo">
+                <span class="etiqueta">¿Quiénes somos?</span>
+                <h2>Despertamos el amor por leer y escribir desde el primer trazo</h2>
+                <p>
+                    En LeoAprende acompañamos a niños y niñas en su proceso de lectoescritura con juego, cercanía y una metodología pensada para cada ritmo.
+                </p>
+                <h2>Nuestra historia y propósito</h2>
+                <p>
+                    En LeoAprende creemos que aprender a leer y escribir no debe sentirse como una obligación, sino como una aventura que abre puertas a la imaginación. Nacimos como un centro especializado en lectoescritura dedicado a transformar los primeros acercamientos a las letras en experiencias significativas, seguras y llenas de curiosidad.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+        <div class="pie">
+            <p><i>&copy; 2026 - LeoAprende 🦁 Centro Educativo</i> <span id="app-version" class="version-app"></span></p>
+            <a href="index.html">Página Principal 🏠</a>
+        </div>
+    </footer>
+
+    <script src="js/app.js?v=2.0.0" defer></script>
+    <script src="js/registro.js?v=2.0.0" defer></script>
+</body>
+</html>

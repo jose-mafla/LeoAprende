@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión | Aprende con Leo</title>
+    <link rel="icon" type="image/png" href="Logo Leo Aprende.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css?v=2.1.0">
+</head>
+<body>
+
+    <header class="encabezado">
+        <a href="index.html" class="logo-grupo">
+            <img src="Logo Leo Aprende.png" alt="Logo de Leo Aprende" class="logo-img">
+            <div class="logo">Leo<span>Aprende</span></div>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navegacion">
+            ☰
+        </button>
+
+        <div class="navegacion" id="navegacion">
+            <nav class="menu">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#actividades">Nuestras Actividades</a>
+                <a href="index.html#somos">¿Quién es Leo?</a>
+            </nav>
+
+            <div class="header-acciones">
+                <a href="index.html" class="boton boton-menu">
+                    ← Volver al inicio
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="registro-seccion">
+        <div class="registro-tarjeta">
+            <span class="etiqueta">¡QUÉ BUENO VERTE DE NUEVO!</span>
+            <h1>Iniciar Sesión</h1>
+            <p class="registro-subtitulo">
+                Ingresa tu correo y contraseña para continuar aprendiendo con Leo.
+            </p>
+
+            <form id="form-login" class="formulario-registro">
+                <div class="campo-grupo">
+                    <label for="login-correo">Correo electrónico</label>
+                    <input type="email" id="login-correo" name="correo" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="login-clave">Contraseña</label>
+                    <input type="password" id="login-clave" name="clave" placeholder="Ingresa tu contraseña" required>
+                </div>
+
+                <button type="submit" class="boton boton-enviar">
+                    Iniciar Sesión 🦁
+                </button>
+            </form>
+
+            <div id="mensaje-login" class="mensaje-registro" role="status" aria-live="polite"></div>
+
+            <p class="registro-pie">
+                ¿Aún no tienes cuenta? <a href="registro.html">Regístrate gratis aquí</a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="pie">
+            <p><i>&copy; 2026 - LeoAprende 🦁 Centro Educativo</i> <span id="app-version" class="version-app"></span></p>
+            <a href="index.html">Página Principal 🏠</a>
+        </div>
+    </footer>
+
+    <script src="js/app.js?v=2.0.0" defer></script>
+    <script src="js/registro.js?v=2.0.0" defer></script>
+</body>
+</html>

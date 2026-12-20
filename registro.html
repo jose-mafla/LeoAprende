@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- LeoAprende v2.0.0 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Gratis | Aprende con Leo</title>
+    <link rel="icon" type="image/png" href="Logo Leo Aprende.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css?v=2.1.0">
+</head>
+<body>
+
+    <header class="encabezado">
+        <a href="index.html" class="logo-grupo">
+            <img src="Logo Leo Aprende.png" alt="Logo de Leo Aprende" class="logo-img">
+            <div class="logo">Leo<span>Aprende</span></div>
+        </a>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navegacion">
+            ☰
+        </button>
+
+        <div class="navegacion" id="navegacion">
+            <nav class="menu">
+                <a href="index.html">Inicio</a>
+                <a href="index.html#actividades">Nuestras Actividades</a>
+                <a href="index.html#somos">¿Quién es Leo?</a>
+            </nav>
+
+            <div class="header-acciones">
+                <a href="index.html" class="boton boton-menu">
+                    ← Volver al inicio
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="registro-seccion">
+        <div class="registro-tarjeta">
+            <span class="etiqueta">¡ÚNETE A LA AVENTURA!</span>
+            <h1>Crea tu cuenta gratis</h1>
+            <p class="registro-subtitulo">
+                Guarda el progreso de tu peque y desbloquea actividades de lectoescritura.
+            </p>
+
+            <form id="form-registro" action="#" method="post" class="formulario-registro">
+                <div class="campo-grupo">
+                    <label for="acudiente">Nombre del acudiente o padre</label>
+                    <input type="text" id="acudiente" name="acudiente" placeholder="Ej: Jose Mafla" required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="peque">Nombre del niño o niña</label>
+                    <input type="text" id="peque" name="peque" placeholder="Ej: Aaron" required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="nivel">¿En qué nivel quiere empezar?</label>
+                    <select id="nivel" name="nivel" required>
+                        <option value="" disabled selected>Selecciona un nivel</option>
+                        <option value="nivel1">Nivel 1: Reconociendo Letras</option>
+                        <option value="nivel2">Nivel 2: Mis Primeras Palabras</option>
+                        <option value="nivel3">Nivel 3: Leyendo con Amor</option>
+                    </select>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="clave">Contraseña</label>
+                    <input type="password" id="clave" name="clave" placeholder="Mínimo 7 caracteres" minlength="7" required>
+                </div>
+
+                <button type="submit" class="boton boton-enviar">
+                    Crear cuenta gratis 🦁
+                </button>
+            </form>
+
+            <div id="mensaje-registro" class="mensaje-registro" role="status" aria-live="polite"></div>
+
+            <p class="registro-pie">
+                ¿Ya tienes una cuenta? <a href="login.html">Inicia sesión aquí</a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="pie">
+            <p><i>&copy; 2026 - LeoAprende 🦁 Centro Educativo</i> <span id="app-version" class="version-app"></span></p>
+            <a href="index.html">Página Principal 🏠</a>
+        </div>
+    </footer>
+
+    <script src="js/app.js?v=2.0.0" defer></script>
+    <script src="js/registro.js?v=2.0.0" defer></script>
+</body>
+</html>
